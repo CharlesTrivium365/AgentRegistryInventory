@@ -1,0 +1,24 @@
+# Rapports puis sorties generes
+*.html
+*.log
+
+# Dossiers de sortie
+output/
+out/
+bin/
+
+# Paquets PowerShell
+*.nupkg
+
+# Resultats de tests Pester
+testResults*.xml
+coverage*.xml
+
+# Fichiers systeme
+.DS_Store
+Thumbs.db
+
+# Editeurs
+.vs/
+.vscode/
+*.user
